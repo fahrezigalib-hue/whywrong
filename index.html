@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhyWrong — the tutor that diagnoses why, not just wrong</title>
+<meta name="description" content="WhyWrong diagnoses the misconception behind a wrong math answer, teaches a 60-second micro-lesson, and adapts the next question to your weakest concept.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="?view=home" data-nav="home" aria-label="WhyWrong home">
+      <span class="brand-mark" aria-hidden="true">?</span>
+      <span class="brand-name">Why<em>Wrong</em></span>
+    </a>
+    <nav aria-label="Main">
+      <button type="button" class="nav-btn" data-nav="home">Home</button>
+      <button type="button" class="nav-btn" data-nav="session">Diagnostic</button>
+      <button type="button" class="nav-btn" data-nav="dashboard">My profile</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+  <div id="app" aria-live="polite"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>WhyWrong — built for ConstructEd 2026 · Track: Understand and Diagnose ·
+       Works fully offline · Your progress never leaves this browser.</p>
+  </div>
+</footer>
+
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
